@@ -1,0 +1,43 @@
+Order ID,Order Date,Region,Product,Quantity,Amount
+N-001,2026-09-20,East,Notebook,3,$12.75
+N-002,08/13/2026,NORTH,Desk Lamp,9,$310.50
+N-003,28 Aug 2026, East ,Desk Lamp,9,$310.50
+N-004,"September 23, 2026",East,Desk Lamp,7,$241.50
+N-005,2026-10-10,South,Office Chair,2,$298.00
+N-006,08/29/2026,,Desk Lamp,2,$69.00
+N-007,29 Aug 2026, East ,Monitor,1,$219.99
+N-008,"September 23, 2026",West,Office Chair,5,$745.00
+N-009,2026-10-11,West,Desk Lamp,5,$172.50
+N-010,,EAST,Desk Lamp,4,$138.00
+N-011,19 Oct 2026, West ,Desk Lamp,1,$34.50
+N-012,"September 24, 2026",North,Monitor,9,"$1,979.91"
+N-013,2026-09-16,North,Monitor,8,"$1,759.92"
+N-014,10/29/2026,WEST,Office Chair,3,$447.00
+N-015,07 Oct 2026, South ,Desk Lamp,5,pending
+N-016,"September 06, 2026",East,Notebook,8,$34.00
+N-017,2026-09-23,West,Desk Lamp,9,$310.50
+N-018,10/02/2026,SOUTH,Notebook,3,$12.75
+N-019,11 Oct 2026, North ,Desk Lamp,2,$69.00
+N-020,"October 16, 2026",South,Notebook,6,$25.50
+N-021,31/08/2026,North,Monitor,2,$439.98
+N-022,08/08/2026,NORTH,Monitor,2,$439.98
+N-023,31 Oct 2026, South ,Monitor,5,"$1,099.95"
+N-024,"September 29, 2026",North,Notebook,1,$4.25
+N-025,2026-10-03,East,Office Chair,2,$298.00
+N-026,08/17/2026,WEST,Office Chair,5,$745.00
+N-027,03 Oct 2026, East ,Monitor,7,"$1,539.93"
+N-028,"September 21, 2026",North,Office Chair,8,"$1,192.00"
+N-029,2026-10-10,North,Office Chair,7,"$1,043.00"
+N-030,10/27/2026,SOUTH,Monitor,6,"$1,319.94"
+N-031,11 Aug 2026, West ,Office Chair,3,$447.00
+N-032,"October 24, 2026",West,Office Chair,4,$596.00
+N-033,2026-10-15,West,Desk Lamp,8,$276.00
+N-034,08/01/2026,WEST,Notebook,5,$21.25
+N-035,17 Sep 2026, North ,Monitor,9,"$1,979.91"
+N-036,"October 19, 2026",East,Office Chair,9,"$1,341.00"
+N-037,2026-09-20,South,Monitor,9,"$1,979.91"
+N-038,08/14/2026,SOUTH,Monitor,7,"$1,539.93"
+N-039,25 Aug 2026, East ,Monitor,1,$219.99
+N-040,"August 21, 2026",East,Office Chair,8,"$1,192.00"
+N-003,28 Aug 2026, East ,Desk Lamp,9,$310.50
+N-008,"September 23, 2026",West,Office Chair,5,$745.00

@@ -1,0 +1,16 @@
+{
+  "input_folder": "data/input",
+  "output_file": "data/output/master_report.xlsx",
+  "day_first": false,
+  "blank_text": "Unknown",
+  "columns": [
+    {"name": "Order ID", "type": "text", "required": true, "aliases": ["Order No", "Order Number", "OrderID"]},
+    {"name": "Order Date", "type": "date", "aliases": ["Date", "Sold On"]},
+    {"name": "Region", "type": "text", "aliases": ["Area", "Territory"]},
+    {"name": "Product", "type": "text", "aliases": ["Item", "Product Name"]},
+    {"name": "Quantity", "type": "number", "aliases": ["Qty", "Units"]},
+    {"name": "Amount", "type": "money", "required": true, "aliases": ["Total", "Sales", "Amount USD"]}
+  ],
+  "summary": {"rows": "Region", "date": "Order Date", "value": "Amount"},
+  "unique_id": "Order ID"
+}

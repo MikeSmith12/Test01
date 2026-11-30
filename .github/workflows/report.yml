@@ -1,0 +1,45 @@
+name: Excel report
+
+on:
+  push:                    # run the tests on every push
+  schedule:
+    - cron: "15 6 * * *"   # every day at 06:15 UTC
+  workflow_dispatch:       # the "Run workflow" button
+
+permissions:
+  contents: read           # the job can read the code and nothing more
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  report:
+    needs: test            # no report if a test fails
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python run_report.py
+      # A run where one file failed is marked red, but its report is still saved.
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: excel-report-${{ github.run_number }}
+          path: data/output/master_report.xlsx
+          if-no-files-found: error
+          retention-days: 30

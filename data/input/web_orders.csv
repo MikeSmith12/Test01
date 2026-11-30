@@ -1,0 +1,32 @@
+Order No;Date;Area;Item;Qty;Total
+W-001;2026-08-14;East;Notebook;1;4.25
+W-002;2026-08-13;North;Office Chair;9;1341.00
+W-003;2026-08-27;South;Desk Lamp;2;69.00
+W-004;2026-09-14;North;Café Table;5;745.00
+W-005;2026-08-15;South;Monitor;2;439.98
+W-006;2026-10-01;North;Monitor;8;1759.92
+W-007;2026-08-14;North;Desk Lamp;3;103.50
+W-008;2026-10-28;West;Notebook;8;34.00
+W-009;2026-10-07;North;Desk Lamp;4;(45.00)
+W-010;2026-08-04;North;Office Chair;9;1341.00
+W-011;2026-10-06;North;Desk Lamp;5;172.50
+W-012;2026-08-29;n/a;Office Chair;6;894.00
+W-013;2026-08-31;South;Office Chair;4;596.00
+W-014;2026-10-06;South;Office Chair;4;596.00
+W-015;2026-08-04;North;Notebook;1;4.25
+W-016;2026-08-25;North;Monitor;5;1099.95
+W-017;2026-09-16;East;Monitor;6;1319.94
+W-018;2026-08-30;South;Office Chair;2;298.00
+W-019;2026-08-27;South;Office Chair;6;894.00
+W-020;2026-10-23;North;Desk Lamp;8;276.00
+W-021;2026-09-19;West;Desk Lamp;2;69.00
+W-022;2026-09-25;North;Monitor;3;659.97
+W-023;2026-09-29;South;Desk Lamp;7;241.50
+W-024;2026-08-22;West;Desk Lamp;3;103.50
+W-025;2026-10-15;South;Desk Lamp;3;103.50
+W-026;2026-10-24;North;Office Chair;8;1192.00
+W-027;2026-10-10;West;Office Chair;9;1341.00
+W-028;2026-10-23;East;Desk Lamp;1;34.50
+W-029;2026-08-25;West;Office Chair;7;1043.00
+W-030;2026-08-28;North;Desk Lamp;5;172.50
+W-031;2026-10-02;East
